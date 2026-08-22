@@ -1,4 +1,33 @@
-__pycache__/
-*.pyc
+# --- Environment / Secrets ---
 .env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
 venv/
+.venv/
+env/
+ENV/
+
+# --- Logs ---
+*.log
+
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Bot runtime files (agar keyin qo'shilsa) ---
+*.session
+*.db
+*.sqlite3
