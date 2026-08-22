@@ -21,6 +21,9 @@ USER_INFO = {
     "ism": "Alixon",
     "familiya": "To'raxonov",
     "tugilgan_sana": "18.10.2012",
+    "qayerda o'qiydi": "English Dom",
+    "nimani o'rganmoqda":"IT Frontend",
+    "Alixon bilan bog'lanish":"@ST_AA4",
 }
 
 
